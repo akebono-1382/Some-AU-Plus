@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "Some AU Plus": {
+      "commandName": "Project"
+    },
+    "プロファイル 1": {
+      "commandName": "Executable",
+      "executablePath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Among Us - MAM\\Among Us.exe"
+    }
+  }
+}
